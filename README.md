@@ -1,6 +1,6 @@
 # To-Do List Application
 
-A simple CLI To-Do List app built with python. It was built to display beginner python concepts such as lists, functions, loops, conditionals, and error handling.
+A simple CLI To-Do List app built with Python. It was built to display beginner Python concepts such as lists, functions, loops, conditionals, and error handling.
 
 ## How to Run
 
