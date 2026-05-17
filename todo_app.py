@@ -21,7 +21,7 @@ def view_tasks():
     if len(tasks) == 0:
         print("You have no tasks to view!")
     else:
-        print("\n===== YOur Tasks =====")
+        print("\n===== Your Tasks =====")
         for index, task in enumerate(tasks, start=1):
             print(f"{index}. {task}")
         print("==========================")        
